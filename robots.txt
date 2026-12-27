@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://brclin.github.io/lab-gestao-clinica/sitemap.xml
